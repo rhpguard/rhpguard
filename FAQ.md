@@ -1,7 +1,7 @@
 # FAQ — RHP Guard
 
 **How is this different from a security plugin?**
-A plugin runs inside PHP and protects against what it knows. After migration to RustyPress there is no PHP interpreter on the server: an uploaded `.php` file has nothing to run it, and flaws in the interpreter itself (such as CVE-2026-109618/109619) no longer apply to the site.
+A plugin runs inside PHP and protects against what it knows. After migration to RHP Press there is no PHP interpreter on the server: an uploaded `.php` file has nothing to run it, and flaws in the interpreter itself (such as CVE-2026-109618/109619) no longer apply to the site.
 
 **Will my site look and work the same?**
 That is the goal, and we measure it: we compare the site's responses byte by byte with PHP. In the pilot, 16 of 17 URLs were identical (the 17th differed only by a random captcha). Before migrating you get a report of what works and what we do not migrate yet.

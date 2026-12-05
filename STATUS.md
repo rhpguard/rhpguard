@@ -1,8 +1,24 @@
-# Status — RHP Guard / RustyPress
+# Status — RHP Guard / RHP Press
 
 Dated milestones. Only things verified by measurement or test; plans are marked as plans.
 
-Last update: **29 Nov 2026**
+Last update: **5 Dec 2026**
+
+## WordPress vs RHP Press (5 Dec 2026)
+
+The same test site (a service business on WordPress with the Divi builder), the same server, each version limited to 2 CPU cores like a cheap VPS. Load generated on the server itself with `ab` (keep-alive, gzip), 10 s per level.
+
+| What | WordPress (PHP 8.5) | RHP Press |
+|---|---|---|
+| Preparing one page | about 250 ms | under 1 ms |
+| Most pages per second | 7.5 | over 100,000 |
+| 64 clients at once: 99% of answers within | 9.1 s | 2 ms |
+| 64 clients at once: pages per second | 2.9 | 63,600 |
+| Errors during the test | 0 | 0 |
+| PHP when a visitor opens a page | yes | none |
+| Pages identical to the original | — | 179 of 180, byte for byte (exception: a random captcha) |
+
+Measured without the network and HTTPS; in a browser, network time, images and scripts come on top. WordPress with a caching plugin would do better than here. Login, the dashboard and forms are served for now by our program translated from PHP, also with no PHP on the server.
 
 ## Key numbers (November 2026)
 
@@ -19,6 +35,8 @@ Last update: **29 Nov 2026**
 Pages computed live are still slower than in PHP today. We measure speed on your site before the migration decision.
 
 ## Log
+
+- **5 Dec 2026** — RHP Press (the new name of RustyPress) serves the visitor pages of the pilot site: all 152 addresses from the site's own traffic counter answer, 147 of them straight from ready pages. Load test against PHP on the same 2 cores: see the table above.
 
 - **29 Nov 2026** — Full WebP support: our own Rust implementation writes files identical to PHP 8.5, with transparency and lossless. Uploading WebP images in WordPress no longer needs conversion to JPEG.
 - **28 Nov 2026** — Upload quarantine: a file whose content does not match its extension, or that contains PHP code, never reaches the site — it goes to quarantine with a log entry. Verified on a copy of the pilot site.

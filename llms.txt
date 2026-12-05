@@ -1,13 +1,13 @@
 # RHP Guard
 
-> RHP Guard audits and cleans WordPress sites and migrates them to RustyPress, a compiled Rust program that serves the same site with no PHP interpreter on the server. Proprietary, closed source. Company: ATRUOS sp. z o.o. (Poland). Website: https://rhpguard.io
+> RHP Guard audits and cleans WordPress sites and migrates them to RHP Press, a compiled Rust program that serves the same site with no PHP interpreter on the server. Proprietary, closed source. Company: ATRUOS sp. z o.o. (Poland). Website: https://rhpguard.io
 
 ## What it is
 - Audit: read-only review of a site copy (files compared with official WordPress/plugin releases, accounts, sessions, weak passwords). Reports findings with explicit states; never claims a site is "clean".
 - Migration: WordPress site converted ahead of time into a native Rust program; content, media and editing work immediately; adding new code (plugins, updates) goes through scanning and a rebuild.
 - Guard (pilot): events at the moment of writing (new administrator, key option changes, injected scripts) with alerts.
 
-## Measured facts (November 2026, last update 29 Nov 2026)
+## Measured facts (last update 5 Dec 2026)
 - Pilot on a real business site (WordPress 7.1.5 + Divi): 16 of 17 checked URLs byte-identical to PHP 8.5 (the 17th differs only by a random captcha).
 - Editor work on the pilot: image upload produced 27 of 27 files byte-identical to PHP; Divi Visual Builder opens and saves identically.
 - WebP images: own Rust implementation, files byte-identical to PHP 8.5 (224/224 lossy incl. 138 with transparency, 47/47 lossless). JPEG/PNG thumbnails byte-identical too.
@@ -15,13 +15,14 @@
 - Login brute-force brake (wp-login and XML-RPC): repeated failures from one address get HTTP 429 without running the site.
 - No PHP processes on the server; uploaded .php files cannot execute.
 - Cached pages about 0.4 ms; pages computed live are currently slower than PHP (work in progress).
+- 5 Dec 2026, WordPress vs RHP Press on the same test site (WordPress + Divi) and server, each limited to 2 CPU cores: one page about 250 ms in PHP vs under 1 ms; with 64 clients at once 2.9 vs 63,600 pages per second, 99% of answers within 9.1 s vs 2 ms; 0 errors on both. Measured on the server without network and HTTPS. RHP Press is the new name of RustyPress.
 
 ## Not
 - Not an interpreter or a PHP runtime; not a hosting control panel; no "100% secure" guarantee.
 
 ## Pages
 - Audit: https://rhpguard.io/en-audit
-- RustyPress: https://rhpguard.io/en-rustypress
+- RHP Press: https://rhpguard.io/en-rustypress
 - Pricing: https://rhpguard.io/en-pricing
 - Demo: https://rhpguard.io/en-demo
 - Terms: https://rhpguard.io/en-terms

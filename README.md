@@ -2,7 +2,7 @@
 
 **A shield for site owners. A wall for attackers.**
 
-RHP Guard audits and cleans WordPress sites, then moves them to **RustyPress**: a compiled Rust program that serves the same site **with no PHP interpreter on the server**. Look, URLs, content and the dashboard stay. The door most break-ins use is gone: an uploaded `.php` file has nothing to run it.
+RHP Guard audits and cleans WordPress sites, then moves them to **RHP Press**: a compiled Rust program that serves the same site **with no PHP interpreter on the server**. Look, URLs, content and the dashboard stay. The door most break-ins use is gone: an uploaded `.php` file has nothing to run it.
 
 The code is closed. This repository is a product card, with no source code.
 
@@ -36,7 +36,7 @@ Full log: **[STATUS.md](STATUS.md)** · Questions: **[FAQ.md](FAQ.md)** · Repor
 
 - [rhpguard.io](https://rhpguard.io/en) — home
 - [Audit](https://rhpguard.io/en-audit) — what we check and what the report looks like
-- [RustyPress](https://rhpguard.io/en-rustypress) — WordPress as a Rust program
+- [RHP Press](https://rhpguard.io/en-rustypress) — WordPress as a Rust program
 - [Pricing](https://rhpguard.io/en-pricing)
 - [Demo](https://rhpguard.io/en-demo)
 - [Terms](https://rhpguard.io/en-terms) · [Privacy](https://rhpguard.io/en-privacy)
@@ -51,4 +51,4 @@ Contact: **help@rhpguard.io**
 
 ## License
 
-RHP Guard and RustyPress software is the property of ATRUOS sp. z o.o. All rights reserved. See [LICENSE](LICENSE).
+RHP Guard and RHP Press software is the property of ATRUOS sp. z o.o. All rights reserved. See [LICENSE](LICENSE).
