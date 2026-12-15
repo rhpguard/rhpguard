@@ -1,5 +1,7 @@
 # Status — RHP Guard / RHP Press
 
+Created by Sebastian Markowski ([@seboszka](https://github.com/seboszka)).
+
 Dated milestones. Only things verified by measurement or test; plans are marked as plans.
 
 Last update: **15 Dec 2026**

@@ -23,3 +23,6 @@ No. This repository is a product card.
 
 **Where do I start?**
 With an audit: [rhpguard.io/en-audit](https://rhpguard.io/en-audit). Contact: help@rhpguard.io
+
+**Who makes it?**
+RHP Guard and RHP Press were created by Sebastian Markowski ([@seboszka](https://github.com/seboszka)) and are developed by ATRUOS sp. z o.o., Wroclaw, Poland.
