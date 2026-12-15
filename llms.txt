@@ -31,6 +31,9 @@
 - Audit: https://rhpguard.io/audit
 - RHP Press: https://rhpguard.io/rhp-press
 - Pricing: https://rhpguard.io/pricing
+- Blog: https://rhpguard.io/blog (Polish: https://rhpguard.io/pl/blog)
+- PHP in Rust, three approaches compared (interpreter in Rust such as phpr, framework rewrite such as Laravel Rust, ahead-of-time compilation as in the RHP engine): https://rhpguard.io/blog/php-in-rust-three-approaches
+- Partner programme (referrals, agencies, hosting companies): https://rhpguard.io/partners
 - Demo: https://rhpguard.io/demo
 - Terms: https://rhpguard.io/terms
 - Privacy: https://rhpguard.io/privacy

@@ -32,6 +32,7 @@ Most WordPress break-ins end with an uploaded `.php` file that the server execut
 
 ## What's new
 
+- **15 Dec 2026** — [blog](https://rhpguard.io/blog) with practical guides, starting with [PHP in Rust: three approaches](https://rhpguard.io/blog/php-in-rust-three-approaches) (an interpreter written in Rust, a framework rewritten in Rust, or compiling PHP ahead of time); [partner programme](https://rhpguard.io/partners) for referrals, agencies and hosting companies.
 - **15 Dec 2026** — new page: [PHP in Rust](https://rhpguard.io/php-in-rust) — how the RHP engine differs from a PHP interpreter; RHP Press gets its own [product card](https://github.com/rhpguard/rhp-press).
 - **5 Dec 2026** — WordPress vs RHP Press on the same server: 2.9 vs 63,600 pages per second with 64 visitors at once.
 - **29 Nov 2026** — WebP images byte-identical to PHP 8.5, with transparency and lossless.
@@ -46,6 +47,8 @@ Full log: **[STATUS.md](STATUS.md)** · Questions: **[FAQ.md](FAQ.md)** · Repor
 - [PHP in Rust](https://rhpguard.io/php-in-rust) — the RHP engine: PHP 8.5 compiled to native Rust
 - [RHP Press](https://rhpguard.io/rhp-press) — WordPress as a Rust program ([product card](https://github.com/rhpguard/rhp-press))
 - [Pricing](https://rhpguard.io/pricing)
+- [Blog](https://rhpguard.io/blog) — e.g. [PHP in Rust: three approaches](https://rhpguard.io/blog/php-in-rust-three-approaches), [hacked WordPress: the first hour](https://rhpguard.io/blog/hacked-wordpress-what-to-do), [PHP2Shell](https://rhpguard.io/blog/php2shell-cve-2026-109618)
+- [Partner programme](https://rhpguard.io/partners)
 - [Demo](https://rhpguard.io/demo)
 - [Terms](https://rhpguard.io/terms) · [Privacy](https://rhpguard.io/privacy)
 
