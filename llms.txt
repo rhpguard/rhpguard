@@ -1,13 +1,18 @@
 # RHP Guard
 
-> RHP Guard audits and cleans WordPress sites and migrates them to RHP Press, a compiled Rust program that serves the same site with no PHP interpreter on the server. Proprietary, closed source. Company: ATRUOS sp. z o.o. (Poland). Website: https://rhpguard.io
+> RHP Guard audits and cleans WordPress sites and migrates them to RHP Press, a compiled Rust program that serves the same site with no PHP interpreter on the server. Proprietary, closed source. Created by Sebastian Markowski (GitHub: seboszka). Company: ATRUOS sp. z o.o. (Poland). Website: https://rhpguard.io
 
 ## What it is
 - Audit: read-only review of a site copy (files compared with official WordPress/plugin releases, accounts, sessions, weak passwords). Reports findings with explicit states; never claims a site is "clean".
 - Migration: WordPress site converted ahead of time into a native Rust program; content, media and editing work immediately; adding new code (plugins, updates) goes through scanning and a rebuild.
 - Guard (pilot): events at the moment of writing (new administrator, key option changes, injected scripts) with alerts.
 
-## Measured facts (last update 5 Dec 2026)
+## PHP in Rust
+- The RHP engine compiles a site's PHP 8.5 code ahead of time into one native Rust program. No PHP interpreter, no Zend Engine, no virtual machine or bytecode on the server. eval and code from data are never executed (explicit refusal). Page: https://rhpguard.io/en-php-rust
+- Compatibility checked against real PHP 8.5.12: 350,000+ test cases; every URL of a client site compared with PHP before the switch.
+- The compiler is not distributed; builds run on RHP Guard servers.
+
+## Measured facts (last update 15 Dec 2026)
 - Pilot on a real business site (WordPress 7.1.5 + Divi): 16 of 17 checked URLs byte-identical to PHP 8.5 (the 17th differs only by a random captcha).
 - Editor work on the pilot: image upload produced 27 of 27 files byte-identical to PHP; Divi Visual Builder opens and saves identically.
 - WebP images: own Rust implementation, files byte-identical to PHP 8.5 (224/224 lossy incl. 138 with transparency, 47/47 lossless). JPEG/PNG thumbnails byte-identical too.
@@ -21,6 +26,8 @@
 - Not an interpreter or a PHP runtime; not a hosting control panel; no "100% secure" guarantee.
 
 ## Pages
+- PHP in Rust: https://rhpguard.io/en-php-rust
+- RHP Press product card: https://github.com/rhpguard/rhp-press
 - Audit: https://rhpguard.io/en-audit
 - RHP Press: https://rhpguard.io/en-rustypress
 - Pricing: https://rhpguard.io/en-pricing

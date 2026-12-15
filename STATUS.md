@@ -2,7 +2,14 @@
 
 Dated milestones. Only things verified by measurement or test; plans are marked as plans.
 
-Last update: **5 Dec 2026**
+Last update: **15 Dec 2026**
+
+## 15 Dec 2026
+
+- New page [PHP in Rust](https://rhpguard.io/en-php-rust): the RHP engine compiles PHP 8.5 to a native Rust program before deployment — no interpreter, no virtual machine on the server.
+- Compatibility library: **350,000+** test cases compared with real PHP 8.5.12, including 102,400 regular-expression comparisons on 810 patterns (every WordPress pattern) and 13,923 date and time-zone cases.
+- In the lab, beyond the pilot site: WooCommerce, Elementor, Yoast SEO, SEOPress and Contact Form 7 run through the engine.
+- RHP Press has its own product card: [rhpguard/rhp-press](https://github.com/rhpguard/rhp-press).
 
 ## WordPress vs RHP Press (5 Dec 2026)
 
