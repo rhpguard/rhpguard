@@ -4,7 +4,7 @@
 
 RHP Guard audits and cleans WordPress sites, then moves them to **[RHP Press](https://github.com/rhpguard/rhp-press)**: a compiled Rust program that serves the same site **with no PHP interpreter on the server**. Look, URLs, content and the dashboard stay. The door most break-ins use is gone: an uploaded `.php` file has nothing to run it.
 
-**PHP in Rust — compiled, not interpreted.** The RHP engine turns a site's PHP 8.5 code into one native Rust program before deployment: no PHP, no Zend Engine, no virtual machine on the server. Every URL is compared with real PHP 8.5 before the switch. → [rhpguard.io/en-php-rust](https://rhpguard.io/en-php-rust)
+**PHP in Rust — compiled, not interpreted.** The RHP engine turns a site's PHP 8.5 code into one native Rust program before deployment: no PHP, no Zend Engine, no virtual machine on the server. Every URL is compared with real PHP 8.5 before the switch. → [rhpguard.io/php-in-rust](https://rhpguard.io/php-in-rust)
 
 Created by **Sebastian Markowski** ([@seboszka](https://github.com/seboszka)).
 
@@ -32,7 +32,7 @@ Most WordPress break-ins end with an uploaded `.php` file that the server execut
 
 ## What's new
 
-- **15 Dec 2026** — new page: [PHP in Rust](https://rhpguard.io/en-php-rust) — how the RHP engine differs from a PHP interpreter; RHP Press gets its own [product card](https://github.com/rhpguard/rhp-press).
+- **15 Dec 2026** — new page: [PHP in Rust](https://rhpguard.io/php-in-rust) — how the RHP engine differs from a PHP interpreter; RHP Press gets its own [product card](https://github.com/rhpguard/rhp-press).
 - **5 Dec 2026** — WordPress vs RHP Press on the same server: 2.9 vs 63,600 pages per second with 64 visitors at once.
 - **29 Nov 2026** — WebP images byte-identical to PHP 8.5, with transparency and lossless.
 - **28 Nov 2026** — upload quarantine; login brute-force brake; Divi Visual Builder parity; image upload 27/27 files identical to PHP.
@@ -41,17 +41,17 @@ Full log: **[STATUS.md](STATUS.md)** · Questions: **[FAQ.md](FAQ.md)** · Repor
 
 ## Website
 
-- [rhpguard.io](https://rhpguard.io/en) — home
-- [Audit](https://rhpguard.io/en-audit) — what we check and what the report looks like
-- [PHP in Rust](https://rhpguard.io/en-php-rust) — the RHP engine: PHP 8.5 compiled to native Rust
-- [RHP Press](https://rhpguard.io/en-rustypress) — WordPress as a Rust program ([product card](https://github.com/rhpguard/rhp-press))
-- [Pricing](https://rhpguard.io/en-pricing)
-- [Demo](https://rhpguard.io/en-demo)
-- [Terms](https://rhpguard.io/en-terms) · [Privacy](https://rhpguard.io/en-privacy)
+- [rhpguard.io](https://rhpguard.io/) — home
+- [Audit](https://rhpguard.io/audit) — what we check and what the report looks like
+- [PHP in Rust](https://rhpguard.io/php-in-rust) — the RHP engine: PHP 8.5 compiled to native Rust
+- [RHP Press](https://rhpguard.io/rhp-press) — WordPress as a Rust program ([product card](https://github.com/rhpguard/rhp-press))
+- [Pricing](https://rhpguard.io/pricing)
+- [Demo](https://rhpguard.io/demo)
+- [Terms](https://rhpguard.io/terms) · [Privacy](https://rhpguard.io/privacy)
 
 ## How to start
 
-1. Go to **[rhpguard.io](https://rhpguard.io/en)** and order an audit.
+1. Go to **[rhpguard.io](https://rhpguard.io/)** and order an audit.
 2. Get a report: what we checked, what we found, what can be migrated.
 3. Decide on the migration. You approve the switch; the previous version stays available to roll back.
 

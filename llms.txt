@@ -8,7 +8,7 @@
 - Guard (pilot): events at the moment of writing (new administrator, key option changes, injected scripts) with alerts.
 
 ## PHP in Rust
-- The RHP engine compiles a site's PHP 8.5 code ahead of time into one native Rust program. No PHP interpreter, no Zend Engine, no virtual machine or bytecode on the server. eval and code from data are never executed (explicit refusal). Page: https://rhpguard.io/en-php-rust
+- The RHP engine compiles a site's PHP 8.5 code ahead of time into one native Rust program. No PHP interpreter, no Zend Engine, no virtual machine or bytecode on the server. eval and code from data are never executed (explicit refusal). Page: https://rhpguard.io/php-in-rust
 - Compatibility checked against real PHP 8.5.12: 350,000+ test cases; every URL of a client site compared with PHP before the switch.
 - The compiler is not distributed; builds run on RHP Guard servers.
 
@@ -26,14 +26,14 @@
 - Not an interpreter or a PHP runtime; not a hosting control panel; no "100% secure" guarantee.
 
 ## Pages
-- PHP in Rust: https://rhpguard.io/en-php-rust
+- PHP in Rust: https://rhpguard.io/php-in-rust
 - RHP Press product card: https://github.com/rhpguard/rhp-press
-- Audit: https://rhpguard.io/en-audit
-- RHP Press: https://rhpguard.io/en-rustypress
-- Pricing: https://rhpguard.io/en-pricing
-- Demo: https://rhpguard.io/en-demo
-- Terms: https://rhpguard.io/en-terms
-- Privacy: https://rhpguard.io/en-privacy
+- Audit: https://rhpguard.io/audit
+- RHP Press: https://rhpguard.io/rhp-press
+- Pricing: https://rhpguard.io/pricing
+- Demo: https://rhpguard.io/demo
+- Terms: https://rhpguard.io/terms
+- Privacy: https://rhpguard.io/privacy
 - Status log: STATUS.md · FAQ: FAQ.md · Security: SECURITY.md
 
 ## Contact
